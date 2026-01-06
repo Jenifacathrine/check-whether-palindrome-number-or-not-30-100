@@ -1,0 +1,1 @@
+# check-whether-palindrome-number-or-not-30-100
